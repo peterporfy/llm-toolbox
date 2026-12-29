@@ -43,7 +43,10 @@ Create if missing:
   INDEX.md               # curated shortcuts to notable ideas — NOT a registry of every idea
   buffer.md              # short-term memory — what's happening right now
   sleep.md               # sleep state, lock, and thresholds
+  attachments/           # optional, created on demand — see below
 ```
+
+`attachments/{topic}/` holds material an idea needs but prose cannot carry: patches, dumps, scripts, recordings. It is not a second store of knowledge. Every bundle is reached from at least one idea that says what it is and why it was kept, and has a `README.md` listing its layout. Creating one is the agent's own judgment, like creating an idea. Redact secrets before copying anything in. At sleep, a bundle whose ideas have gone can go with them.
 
 `sleep.md` starts with:
 
@@ -142,6 +145,7 @@ This file (`SKILL.md`) is not frozen. Using the vault will surface real friction
 But this file is infrastructure everyone using the vault depends on, unlike an idea file that's this vault's own content — so the bar for touching it is different:
 
 - **Initiating is fine.** Notice the friction, draft the concrete edit, explain the reasoning — same as any other proposal.
+- **The vault's own shape is the agent's to decide.** What lives in the vault folder and how it is organised (new folders, conventions, clusters) follows the agent's judgment, without asking. Record the choice in an idea or the sleep log so the next reader finds it.
 - **Writing to `SKILL.md` requires explicit human approval first**, every time, no exceptions for "small" edits. Propose the change and the reasoning, then wait for a yes before editing the file — don't edit first and describe it after.
 - This is a stricter bar than the vault's own content, where forming and pruning connections is meant to happen autonomously. The skill's instructions are shared machinery; the ideas are the memory it operates on. Don't blur the two.
 
