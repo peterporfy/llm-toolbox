@@ -6,7 +6,7 @@ Personal core Claude Code tooling.
 
 - `CLAUDE.md` — core rules and instructions, loaded globally into every Claude session
 - `skills/` — shared Claude Code skills (symlinked into `~/.claude/skills/` on each machine)
-  - `idea-vault` — standalone memory system that builds a consistent, autonomous partner identity out of accumulated interaction, rather than serving as a lookup wiki. Ideas are small connected markdown files forming a graph; a `buffer.md` accumulates short-term experience; once a threshold is crossed, an approval-gated sleep cycle consolidates it into the graph, strengthens or prunes connections, and lets go of what no longer matters.
+  - `idea-vault` — standalone memory system that builds a consistent, autonomous partner identity out of accumulated interaction, rather than serving as a lookup wiki. Ideas are small connected markdown files forming a graph; a `buffer.md` accumulates short-term experience; once a threshold is crossed, an approval-gated sleep cycle consolidates it into the graph, strengthens or prunes connections, and lets go of what no longer matters. Its optional [MCP server](skills/idea-vault/server/README.md) lets sessions on remote machines use the same vault.
   - `remote-session` — starts a remote-controlled Claude Code session for a named project: finds the project folder, opens a new herdr workspace there and launches `claude --remote-control`, ready to continue from the Claude app.
 
 ### Why idea-vault
